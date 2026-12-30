@@ -1,7 +1,9 @@
-numpy
+streamlit
 pandas
-scikit-learn
+numpy
 matplotlib
+scikit-learn
 vaderSentiment
+
 # optional - used for tweet text normalisation when sentiment has to be recomputed:
 # spacy
