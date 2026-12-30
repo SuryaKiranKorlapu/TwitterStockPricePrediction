@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+vaderSentiment
+# optional - used for tweet text normalisation when sentiment has to be recomputed:
+# spacy
